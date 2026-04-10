@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-primary: #FF3B5C; /* TikTok Red */
+  --color-brand-secondary: #00F2EA; /* TikTok Cyan */
+  --color-brand-accent: #FF8A00; /* Reddit Orange */
+  --color-brand-dark: #010101;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-black font-sans antialiased overflow-hidden;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

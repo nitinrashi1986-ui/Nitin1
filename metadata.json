@@ -1,0 +1,8 @@
+{
+  "name": "Vibeo",
+  "description": "A hybrid social media ecosystem merging TikTok feeds, Instagram aesthetics, and Reddit communities with a pioneering Zero-Connectivity Offline Mode.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
